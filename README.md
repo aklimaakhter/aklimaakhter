@@ -13,6 +13,6 @@
 - 📱 Using **Node.js, Express.js, PostgreSQL, MongoDB and Prisma** for the backend.
 - 🛠️ I'm currently learning **Docker, Redis and system design**.
 - 💬 Ask me about **Full-Stack (React, Next, Node, Express, PostgreSQL)**.
-- 🌐 Explore my portfolio: https://my-personal-portfolio-nine-gamma.vercel.app/
+- 🌐 Explore my portfolio: [Portfolio](https://my-personal-portfolio-nine-gamma.vercel.app/)
 - 💼 Open for **freelance work**
-- 📫 Feel free to reach me out: [aklima00191@gmail.com](mailto:aklima00191@gmail.com)
+- 📫 Feel free to reach me out: [email](mailto:aklima00191@gmail.com)
