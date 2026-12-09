@@ -25,7 +25,25 @@
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,nodejs,express,mongodb,postgres,prisma,git,github,vercel&perline=8" alt="tech stack" />
 </p>
 
+## 🚀 Featured Projects
 
+### 🩸 Blood Donation Emergency Platform
+A full-stack platform that connects people who need blood with donors during emergencies.
+- **Frontend:** Next.js (App Router), TypeScript, shadcn/ui, TanStack Query
+- **Backend:** Express, Prisma, PostgreSQL, Redis, Zod
+- 🔗 [Frontend Repo](https://github.com/aklimaakhter/blood-donation-emergency-platform-frontend) · [Backend Repo](https://github.com/aklimaakhter/blood-donation-emergency-platform-backend) · [Live Site](https://blood-donation-emergency-platform-f.vercel.app/)
+
+### 🏠 Rent Nest
+A full-stack rental platform for finding and managing rental properties.
+- **Frontend:** Next.js (App Router), TypeScript, shadcn/ui, TanStack Query
+- **Backend:** Express, Prisma, PostgreSQL, Redis, Zod
+- 🔗 [Frontend Repo](https://github.com/aklimaakhter/rent-nest-frontend) · [Backend Repo](https://github.com/aklimaakhter/assaingment-4-rentNest) · [Live Site](https://rent-nest-frontend-dusky.vercel.app/)
+
+### 📚 Book Warehouse Management
+A MERN stack application to manage a book warehouse inventory.
+- **Frontend:** React, React Router, React Bootstrap, Firebase, Axios, React Hook Form, React Toastify
+- **Backend:** Node.js, Express, MongoDB, JWT, CORS, dotenv
+- 🔗 [Client Repo](https://github.com/aklimaakhter/book-warehouse-client-side11) · [Server Repo](https://github.com/aklimaakhter/book-warehouse-server-side-11) · [Live Site](https://book-warehouse-management.web.app/)
 
 ## 🤝 Connect with me
 
