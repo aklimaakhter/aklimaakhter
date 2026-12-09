@@ -1,4 +1,4 @@
-<img src="./github-banner-v8.png" alt="Aklima Akhter - Full Stack Developer" width="100%" />
+<img src="./github-banner-v7.png" alt="Aklima Akhter - Full Stack Developer" width="100%" />
 
 <h1 align="center">Hi 👋, I'm Aklima Akhter</h1>
 
