@@ -48,7 +48,7 @@ A full-stack rental platform for finding and managing rental properties.
 A MERN stack application to manage a book warehouse inventory.
 - **Frontend:** React, React Router, React Bootstrap, Firebase, Axios, React Hook Form, React Toastify
 - **Backend:** Node.js, Express, MongoDB, JWT, CORS, dotenv
-- 🔗 [Client Repo](https://github.com/aklimaakhter/book-warehouse-client-side11) · [Server Repo](https://github.com/aklimaakhter/book-warehouse-server-side-11) · [Live Site](https://book-warehouse-management.web.app/](https://book-warehouse-client-side11.vercel.app/))
+- 🔗 [Client Repo](https://github.com/aklimaakhter/book-warehouse-client-side11) · [Server Repo](https://github.com/aklimaakhter/book-warehouse-server-side-11) · [Live Site](https://book-warehouse-client-side11.vercel.app/)
 
 ## 🎓 Achievements
 
